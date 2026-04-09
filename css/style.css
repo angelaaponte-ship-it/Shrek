@@ -1,0 +1,422 @@
+:root{
+    --verdeoscuro:#1A2608;
+    --verdemoscuro:#3E5916;
+    --verdemclaro:#97BF3F;
+    --verdeclaro:#DDF291;
+    --piel:#D9AE89;
+}
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+@media (min-width:760px) {
+   
+}
+.eagle-lake-regular {
+  font-family: "Eagle Lake", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+    scroll-snap-type: y proximity;
+}
+body{
+    font-size: 16px;
+    font-family: "Eagle Lake", serif;
+    background-image: linear-gradient(to top, #DDF291 0%, #3E5916 100% );
+}
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    width: 3.8rem;
+}
+span{
+    font-size: 2rem;
+}
+
+h1,h2,h3{
+    text-align: center;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    color: #1A2608;
+}
+
+.titulo span{
+    font-size: 2rem;
+    color: #DDF291;
+}
+
+.contenedor{
+    width: 120rem;
+    margin: 0 auto;
+}
+
+.nav-bg{
+    background-color: #3E5916;
+}
+
+.navegacion-principal{ 
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.navegacion-principal a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.navegacion-principal a:hover{
+    color: #1A2608;
+    font-size: 2rem;
+    background-color: #a57213;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+@media (min-width:768px) {
+    .navegacion-principal{
+   flex-direction: row;
+   justify-content: space-between;
+   }
+}
+
+.hero{
+    background-image: url(../Img/banner\ shrek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero{
+    position: absolute;
+    background-color: #72390850;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+
+.contenido-hero h2{
+    color: aliceblue;
+}
+
+.contenido-hero p{
+    color: rgb(52, 70, 11);
+}
+
+
+.servicios,
+.navegacion-principal,
+.formulario{
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+}
+
+.boton{
+    background-color: #1A2608;
+    color: #97BF3F;
+    padding: 1rem 3rem;
+    margin-top: 1rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5rem;
+    width: 90%;
+    text-align: center;
+    border: none;
+}
+
+.boton:hover{
+    cursor: pointer;
+    color: #d2ebac;
+    background-color: #ffa600;
+}
+
+.w-100{width: 100%;}
+@media (min-width: 768px) {
+    .w-100{width: auto;}
+}
+
+.flex{
+    justify-content: flex;
+}
+
+.alinear-derecha{
+    justify-content: flex-end;
+}
+
+.servicios{
+    display: grid;  
+    grid-template-columns: 33.3% 33.3% 33.3%;
+    column-gap: 1rem;
+}
+
+.servicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3{
+    color: #aeff00;
+}
+
+.servicio p{
+    line-height: 2;
+    text-align: center;
+}
+
+.servicio .icono{
+    height: 15rem;
+    width: 15rem;
+    background-color: #aa920d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario{
+    background-color: #5c8320;
+    width: min(60rem, 100%);
+    margin: 4rem auto;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.formulario fieldset{
+    border: none;
+}
+
+.formulario legend{
+    text-align: center;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+@media (min-width: 768px){
+    .contenedor-campos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto auto 20rem;
+        column-gap: 1rem;
+    }
+}
+
+.campo{
+    margin-bottom: 1rem;
+}
+
+.campo label{
+    color: #f0b341;
+    font-weight: bold;
+    margin-bottom: 5rem;
+    display: block;
+}
+
+.campo textarea{
+    height: 20rem;
+}
+
+.input-text{
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+/*PERSONAJES*/
+
+.hero-personajes{
+    background-image: url(../Img/banner\ shrek2.jpg.);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenedor h2{
+     color: #e29300;
+}
+
+.personajes-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.personaje{
+    background-color: #5c8320;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.personaje a{
+    text-decoration: none;
+    color: #aeff00;
+    font-size: 2.2rem;
+    margin-top: 2rem;
+}
+
+.personaje p{
+    color: #fff;
+}
+
+.personaje img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+
+/*MUNDO*/
+
+.hero-mundo{
+    background-image: url(../Img/banner\ shrek3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.peliculas-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.pelicula{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    background-color: #2a4108;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.pelicula img{
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+.pelicula h3{
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.origen h2{
+    color: #a57213;
+}
+
+.origen-contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.origen-texto{
+    line-height: 1.6;
+}
+
+/*TEORIAS*/
+
+.hero-teorias{
+    background-image: url(../Img/banner4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.hero-teoria{
+    color: #1A2608;
+}
+
+.teorias-box{
+    background-color: #5c8320;
+    padding: 2rem;
+    border-radius: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    margin-top: 3rem;
+    align-items: center;
+}
+
+.teorias-img{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.teorias-img img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.teorias-texto p{
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.teorias-li{
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #aeff00;
+    color: black;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.teorias-li:hover{
+    cursor: pointer;
+    color: #334d0a;
+    background-color: #ffa600;
+    text-transform: uppercase;
+}
